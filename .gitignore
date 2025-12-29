@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+# Node/Nest
+**/node_modules/
+**/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Flutter
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/.pub-cache/
+**/.metadata
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
